@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 difficulty=normal
+=======
+difficulty=hard
+>>>>>>> 801ce3b57074069e4cbdd35da75ddee51415770d
